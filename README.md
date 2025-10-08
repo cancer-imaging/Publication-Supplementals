@@ -1,4 +1,4 @@
-This repository contains the fabrication instructions and 3D printing STL model to reproduce the agar-intralipid lung mimicking phantom described in [INSERT DOI WHEN AVAILABLE]
+This repository contains the fabrication instructions and 3D printing STL model to reproduce the agar-intralipid lung mimicking phantom described in (https://doi.org/10.1117/1.JBO.30.10.105002)
 We recommend printing the mold using a fused filament device (we use the Bambu P1S) with PLA (Bambu basic), to facilitate cutting and removal of the lumen cone.
 
 Journal Article Abstract:
